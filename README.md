@@ -27,3 +27,6 @@ the student management system is a web-based application designed to manage stud
 4.feature registration
 ## project goal
 To enhance student management system
+## description
+the student dashboard is a module of the student management system that provides student a centralised view of their academic information
+after login student can access their profile
